@@ -1,0 +1,14 @@
+artifact_uri: file:///workspaces/wandernest-rag-chatbot/MSGenAI_Project_3_Code-main%20-%20Copy/mlruns/504210903639826212/fdb9b3c06f7d435caafdbb5e00f693b3/artifacts
+end_time: 1775293073924
+entry_point_name: ''
+experiment_id: '504210903639826212'
+lifecycle_stage: active
+run_id: fdb9b3c06f7d435caafdbb5e00f693b3
+run_name: search_travel_info
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1775293072833
+status: 3
+tags: []
+user_id: codespace
